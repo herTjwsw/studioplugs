@@ -1,0 +1,30 @@
+4b Equals - Only outputs if all 4 inputs are enabled. Basically equals' big brother.
+AND - Outputs if both are true.
+Add - Adds two numbers. 
+Buffer - Useful for organizing your logic so you don't spend 1 hour trying to figure out what's breaking your logic.
+CFrame (anything) - Self Explanatory.
+Clamp
+Color3 Combiner
+Color3 Splitter - Splits a Color3 value into R, G, and B.
+Constant - A constant value that sets an input into it's type forever.
+Cos - Calculates COS of the value.
+Count - Adds from starting value incrementing from the step number. If step input is true, it counts, else it will pause, The reset input resets the value.
+Demux 2x1 - A 2:1 demultiplexer. Selects between two inputs based on a control input.
+Demux 4x2 - A 4:2 demultiplexer. Selects between four inputs based on two control inputs.
+Delay - Delays the input by a couple of seconds. 
+Divide - Divides two numbers.
+Equals - Outputs true if both inputs are the same.
+Greater Than - Outputs true if input A is greater than input B.
+Impulse Timer - Times a pulse or true boolean output and sets how long it should output true depending on time pulse and pulse every input.
+Lamp - A lamp that lights up if the input is true.
+Less Than - Outputs true if input A is less than input B.
+Mux 2x1 - A 2:1 multiplexer. Selects between two inputs based on a control input.
+Mux 4x2 - A 4:2 multiplexer. Selects between four inputs based on two control input.
+Num Converter - Combines the two values and returns them. Useful for displaying large numbers in a smoother way.
+Num to Bool - Returns true if the first value aka number 1 is greater than 0 and returns false if the number is over 0 or under.
+Power - Calculates A to the power of B.
+Sin - Calculates SIN of the value.
+Tan - Calculates TAN of the value.
+Tetration - Stacks input 1 as a power tower input 2 times. 3 and 3 gives 3^(3^3), while huge results inf.
+Vector3 Combiner - Combines the values of X, Y, and Z into a Vector3 Value.
+Vector3 Splitter. Splits Vector3 values into X, Y, and Z.
