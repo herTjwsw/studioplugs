@@ -1,0 +1,76 @@
+4b Equals
+
+AND
+Add
+Buffer
+CFrame Combiner
+CFrame From
+CFrame Splitter
+CFrame To
+Clamp
+Color3 Combiner
+Color3 Splitter
+Conditonal
+Constant
+Cos (Cosine)
+Count
+DEMUX 2x1
+DEMUX 4x2
+Delay
+Delta Time
+Device Sensor
+Displayer
+Divide
+Emote Trigger
+Equals
+Equals greater
+Equals less
+Event
+Frame
+Get
+Greater Then
+Gui Image
+Gui Text
+Impulse Timer
+Key Sensor
+Lamp
+Laser Pointer
+Less Than
+Logic Button
+MUX 2x1
+MUX 4x2
+Math
+Memory
+Mouse Sensor
+Multiply
+NAND
+NOR
+NOT
+Negative
+Not Equals
+Num Converter
+Num To Bool
+OR
+Power
+Proximity Sensor
+Random
+Screen
+Screen Ratio
+Settings Reader
+Sin
+String
+Subtract
+Switch
+Tan
+Tetration
+To Number
+To String
+Toggle
+Vector2 Combiner
+Vector2 Splitter
+Vector2 To
+Vector3 Combiner
+Vector3 Splitter
+Vector3 To
+XNOR
+XOR
