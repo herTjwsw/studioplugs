@@ -1,0 +1,13 @@
+And - A (boolean), B (boolean), Output (boolean)
+Buffer - Value (boolean, string, number, Vector3, color3, Vector2), Output (any). properties - Color, Values
+Clamp - Value (Number), Min (Number), Max (Number), Output (Number)
+Constant - Logic Text (any) Type, (boolean, string, number, vector3, color3, cframe), Logic Text 
+Any logic gates (Nor, Not, And, Or, etc.) have boolean as inputs or outputs.
+Cos, Sin, and Tan have Number inputs and outputs.
+Count uses boolean and number.
+Demuxes use any as inputs, while outputs just use number and boolean. Same goes for Muxes.
+Multply, add, divide, and subtract use number, cframe, and vector3.
+Vec3 String uses numbers as input, and vector3 as output.
+Vec3 comb uses number and string for input, and output is Vec3.
+Vec3 to uses vec3 and number for Input3, while the other two use vec3. Output is same for Input3.
+Screens are for Text, as a reminder. Decimal Places is in properties, Value is any, Color and TextColor is Color3. Font is changable.
